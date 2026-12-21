@@ -1,0 +1,18 @@
+{
+  "antigravity-dream": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/hook_session_start.py",
+        "timeout": 5
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/hook_stop.py",
+        "timeout": 5
+      }
+    ]
+  }
+}

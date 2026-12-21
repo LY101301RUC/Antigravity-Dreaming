@@ -1,0 +1,20 @@
+{
+  "name": "antigravity-dream",
+  "displayName": "Antigravity Dream",
+  "version": "1.0.0",
+  "description": "Anthropic × Gemini native memory consolidation: zero-token turn digesting, 20-session / 7-day reminders, and non-destructive four-tier rule routing.",
+  "author": {
+    "name": "LY101301RUC",
+    "url": "https://github.com/LY101301RUC"
+  },
+  "homepage": "https://github.com/LY101301RUC/Antigravity-Dreaming",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LY101301RUC/Antigravity-Dreaming"
+  },
+  "suggestedPrompts": [
+    "运行 dream 整理当前项目记忆",
+    "强制运行 dream 并生成记忆变更提案",
+    "查看当前工作区的 dream 记忆账本状态"
+  ]
+}
