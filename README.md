@@ -54,7 +54,7 @@
 
 ## 快速安装
 
-环境要求：**Python 3.9+**（零第三方依赖，仅使用标准库）与 **Google Antigravity**。
+环境要求：**macOS / Linux**、**Python 3.9+**（零第三方依赖，仅使用标准库）与 **Google Antigravity**。
 
 ```bash
 git clone https://github.com/LY101301RUC/Antigravity-Dreaming.git
